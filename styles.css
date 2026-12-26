@@ -1,0 +1,122 @@
+*{
+    /* margin:0; */
+    /* padding:0; */
+    box-sizing: border-box;
+}
+body{
+    background-color:#FBF6EE;
+}
+.navcontainer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:2px solid #d3b492;
+    border-bottom-width: 100%;  
+
+    
+}
+h2{
+    margin-left:50px;
+}
+.navbar{
+    display:flex;
+    gap:25px;
+    list-style-type: none;
+    margin-right: 50px;
+
+}
+.navbar a{
+    text-decoration: none;
+    color:black;
+    font-size:1.2rem;
+
+}
+.neighbourhood{
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top:50px;
+    margin-bottom:100px;
+       
+}
+h3{
+    font-size:1rem;
+}
+.h3neighbour{
+    color:brown;
+}
+h1{
+    font-size:3rem;
+}
+button{
+    border-radius: 4rem;
+}
+.firstbutton{
+    background-color:#9C4A1A;
+}
+
+
+img{
+    border-top-left-radius: 30%;
+    border-top-right-radius: 30%;
+}
+.outer{
+    background-color: white;
+    /* margin-top: 500px; */
+    display:flex;
+    flex-direction: column;
+}
+
+.baked{
+    margin-top:40px;
+    margin-left:80px;
+    font-size:1.5rem;
+}
+
+.bakedtoday{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top:30px;
+
+}
+img{
+    border-bottom-left-radius:3rem;
+    border-bottom-right-radius: 3rem;
+}
+.text{
+    text-align: center;
+}
+.text h2{
+    font-size:50px;
+}
+footer{
+    display:flex;
+    justify-content:space-evenly;
+    gap:200px;
+    /* margin:50px auto; */
+    text-align: left;
+    background:#2B1D14;
+    bottom:0;
+    
+    /* position:sticky; */
+
+}
+footer h2{
+    color:#FBF6EE;
+}
+footer p {
+    color:white;
+}
+.visit{
+    text-align: center;
+    margin-top:20px;
+}
+.opening{
+    text-align: center;
+    margin-top:20px;
+}
+.touch{
+    text-align: center;
+    margin-top:20px;
+}
