@@ -53,6 +53,14 @@ button{
 }
 .firstbutton{
     background-color:#9C4A1A;
+    padding:0.5rem;
+    width:150px;
+    color:white;
+}
+.secondbutton{
+    width:150px;
+    padding:0.5rem;
+    background:#FBF6EE;
 }
 
 
@@ -91,16 +99,16 @@ img{
     font-size:50px;
 }
 footer{
+    background:#2B1D14;
+    /* position:sticky; */
+}
+.contact{
     display:flex;
     justify-content:space-evenly;
     gap:200px;
     /* margin:50px auto; */
     text-align: left;
-    background:#2B1D14;
     bottom:0;
-    
-    /* position:sticky; */
-
 }
 footer h2{
     color:#FBF6EE;
@@ -109,7 +117,8 @@ footer p {
     color:white;
 }
 .visit{
-    text-align: center;
+    text-align:center;
+    margin-left:1rem;
     margin-top:20px;
 }
 .opening{
@@ -119,4 +128,10 @@ footer p {
 .touch{
     text-align: center;
     margin-top:20px;
+}
+.copy{
+    padding-bottom:2rem;
+    margin-left:17rem;
+    font-size:0.9rem;
+    color:#6C5D4E;
 }
